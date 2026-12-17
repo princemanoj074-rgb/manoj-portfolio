@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brewseum — A Museum of Coffee</title>
+<meta name="claude:search" content="Website for Brewseum, a classy American specialty coffee café styled like a museum. Visitors browse the coffee menu as exhibits, read the story, and find hours and location. Deep green and brass palette with elegant serif type.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--green:#12291c;--green2:#1b3a29;--brass:#c39a4f;--brass2:#e0c185;--ivory:#f6f1e7;--ink:#1d2a22;--muted:#5d6a60;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:Jost,"Helvetica Neue",Arial,sans-serif;font-weight:300;line-height:1.7;font-size:17px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:500;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:absolute;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:22px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--brass2);font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;letter-spacing:.06em}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{text-decoration:none;color:#e9e1cf}
+nav ul a:hover{color:var(--brass2)}
+.hero{background:radial-gradient(ellipse at 70% 40%,var(--green2),var(--green) 70%);color:var(--ivory);padding:170px 0 110px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(54px,9vw,112px);letter-spacing:.01em}
+.hero h1 em{font-style:italic;color:var(--brass2)}
+.hero p{max-width:30em;color:#d6d0bf;font-size:19px;margin:26px 0 34px}
+.btn{display:inline-block;padding:14px 30px;border:1px solid var(--brass);color:var(--brass2);text-decoration:none;font-size:15px;letter-spacing:.08em;transition:background .25s,color .25s}
+.btn:hover{background:var(--brass);color:var(--green)}
+.btn.solid{background:var(--brass);color:var(--green);margin-right:12px}
+.btn.solid:hover{background:var(--brass2)}
+.facade{width:100%;max-width:380px;justify-self:end;filter:drop-shadow(0 20px 40px rgba(0,0,0,.35))}
+.steam path{stroke-dasharray:60;animation:rise 5s ease-in-out infinite}
+@keyframes rise{0%{stroke-dashoffset:60;opacity:0}40%{opacity:1}100%{stroke-dashoffset:-60;opacity:0}}
+@media (prefers-reduced-motion:reduce){.steam path{animation:none;opacity:.8}html{scroll-behavior:auto}}
+section{padding:96px 0}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.story h2,.menu h2,.visit h2{font-size:clamp(38px,5vw,58px);color:var(--green)}
+.story p{margin:0 0 18px;color:var(--muted)}
+.menu{background:#ece4d3}
+.menu .intro{max-width:34em;color:var(--muted);margin:14px 0 48px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.plaque{background:var(--ivory);border:1px solid var(--brass);padding:30px 26px;position:relative}
+.plaque::before{content:"";position:absolute;inset:6px;border:1px solid rgba(195,154,79,.4);pointer-events:none}
+.plaque h3{font-size:30px;color:var(--green)}
+.plaque .origin{font-style:italic;font-family:"Cormorant Garamond",Georgia,serif;font-size:18px;color:var(--brass);margin:4px 0 12px}
+.plaque p{margin:0 0 18px;font-size:15.5px;color:var(--muted)}
+.price{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;color:var(--green);font-weight:600}
+.visit{background:var(--green);color:var(--ivory)}
+.visit h2{color:var(--brass2)}
+.visit .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:40px}
+.visit h3{font-size:24px;color:var(--brass2);margin-bottom:8px}
+.visit p{margin:0;color:#d6d0bf}
+footer{background:#0c1d13;color:#a9a592;padding:36px 0;font-size:14px;text-align:center}
+@media (max-width:820px){.hero .wrap,.story,.grid,.visit .cols{grid-template-columns:1fr}.facade{justify-self:center;max-width:260px;order:-1}.hero{padding-top:130px}nav ul{display:none}section{padding:64px 0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="#top" aria-label="Brewseum home">
+<svg width="34" height="34" viewBox="0 0 64 64" fill="none" stroke="#c39a4f" stroke-width="2.2" aria-hidden="true"><path d="M8 58V28L32 8l24 20v30"/><path d="M4 58h56"/><path d="M18 58V34M46 58V34"/><path d="M22 36h20v8a10 10 0 0 1-20 0z"/><path d="M42 38h3a3 3 0 0 1 0 6h-3"/></svg>
+Brewseum</a>
+<ul><li><a href="#story">Our story</a></li><li><a href="#menu">The collection</a></li><li><a href="#visit">Visit</a></li></ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div>
+<h1>Brewseum</h1>
+<h1 style="font-size:clamp(28px,4vw,46px);margin-top:10px;font-style:italic;color:var(--brass2)">Where coffee is the art.</h1>
+<p>A café built like a gallery. Every cup is an exhibit: single-origin beans, roasted small, poured with patience.</p>
+<a class="btn solid" href="#menu">View the collection</a><a class="btn" href="#visit">Plan your visit</a>
+</div>
+<svg class="facade" viewBox="0 0 320 360" fill="none" role="img" aria-label="Brewseum logo: a museum facade with a coffee cup">
+<path d="M20 330V150L160 40l140 110v180z" stroke="#c39a4f" stroke-width="2"/>
+<path d="M4 330h312M4 344h312" stroke="#c39a4f" stroke-width="2"/>
+<path d="M60 330V170M110 330V170M210 330V170M260 330V170" stroke="#c39a4f" stroke-width="2"/>
+<path d="M120 190h80v40a40 40 0 0 1-80 0z" fill="#c39a4f"/>
+<path d="M200 200h14a14 14 0 0 1 0 28h-14" stroke="#c39a4f" stroke-width="5"/>
+<path d="M104 292h112" stroke="#c39a4f" stroke-width="4"/>
+<g class="steam" stroke="#e0c185" stroke-width="3" stroke-linecap="round"><path d="M140 176c-10-12 10-20 0-32"/><path d="M160 176c-10-12 10-20 0-32"/><path d="M180 176c-10-12 10-20 0-32"/></g>
+<circle cx="160" cy="100" r="16" stroke="#c39a4f" stroke-width="2"/>
+</svg>
+</div></header>
+
+<section class="story" id="story"><div class="wrap story">
+<h2>A museum for the cup, a home for the neighborhood.</h2>
+<div>
+<p>Brewseum began with a simple idea: coffee deserves the same care we give to art. We source from small farms in Colombia, Ethiopia and Guatemala, and roast every batch in-house.</p>
+<p>Come in for a flat white and stay for the afternoon. Our gallery tables, brass details and slow bar are made for conversation, quiet work and long mornings.</p>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+<h2>The collection</h2>
+<p class="intro">Six signature exhibits, rotating with the seasons. Ask your barista for the story behind each bean.</p>
+<div class="grid">
+<article class="plaque"><h3>Gallery Espresso</h3><div class="origin">Colombia, Huila</div><p>Dark chocolate, toasted almond, a long caramel finish.</p><span class="price">$4</span></article>
+<article class="plaque"><h3>The Curator’s Latte</h3><div class="origin">Ethiopia, Guji</div><p>Silky steamed milk, blueberry sweetness, honey on the finish.</p><span class="price">$6</span></article>
+<article class="plaque"><h3>Brass Cold Brew</h3><div class="origin">Guatemala, Antigua</div><p>Steeped for 18 hours. Smooth, cocoa-rich and slightly smoky.</p><span class="price">$6</span></article>
+<article class="plaque"><h3>Vanilla Bean Cortado</h3><div class="origin">House blend</div><p>Equal parts espresso and warm milk with real Madagascar vanilla.</p><span class="price">$5</span></article>
+<article class="plaque"><h3>Maple Oat Flat White</h3><div class="origin">Brazil, Cerrado</div><p>Velvety oat milk, Vermont maple, roasted hazelnut notes.</p><span class="price">$6</span></article>
+<article class="plaque"><h3>Butter Croissant</h3><div class="origin">Baked each morning</div><p>Flaky, golden and the right companion to any exhibit above.</p><span class="price">$4</span></article>
+</div></div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+<h2>Plan your visit</h2>
+<div class="cols">
+<div><h3>Hours</h3><p>Monday to Friday, 7 am to 8 pm<br>Saturday and Sunday, 8 am to 9 pm</p></div>
+<div><h3>Location</h3><p>Add your street address here<br>Hyderabad, India</p></div>
+<div><h3>Contact</h3><p>hello@brewseum.com<br>Add your phone number</p></div>
+</div></div></section>
+
+<footer>© 2026 Brewseum. Coffee worth a visit.</footer>
+</body>
+</html>
